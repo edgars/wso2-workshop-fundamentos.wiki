@@ -1,1 +1,1 @@
-![](http://architectblog.wso2.com/wp-content/themes/wso2blog/images/blog-logo.gif)
+![](http://www.nbqsa.org/wp-content/uploads/2014/08/wso2-logo-e1412323639751.jpg)
