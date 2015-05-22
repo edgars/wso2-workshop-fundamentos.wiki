@@ -1,0 +1,1 @@
+![](http://architectblog.wso2.com/wp-content/themes/wso2blog/images/blog-logo.gif)
